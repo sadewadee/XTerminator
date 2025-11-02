@@ -1,0 +1,57 @@
+# Core Dependencies
+# Python>=3.10 (handled by runtime, not pip)
+
+# Async & Web
+asyncio>=3.10
+aiohttp>=3.8.0
+FastAPI>=0.100.0
+uvicorn>=0.23.0
+
+# Database
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+alembic>=1.12.0  # Database migrations
+
+# APIs - AI Services Only (NO external SERP APIs)
+google-generativeai>=0.3.0  # Gemini (content + image generation)
+openai>=1.0.0  # ChatGPT (optional, fallback)
+anthropic>=0.7.0  # Claude (optional, fallback)
+requests>=2.31.0  # HTTP requests
+
+# SERP Scraping - Scrapling + CamoufoxBrowser
+scrapling[fetchers]>=1.0.0  # Adaptive web scraping (primary)
+camoufox>=0.1.0  # Anti-detect Firefox (optional, for extra stealth)
+playwright>=1.40.0  # Browser automation (used by Scrapling)
+beautifulsoup4>=4.12.0  # HTML parsing (optional, for backup extraction)
+
+# Scheduling & Queue
+APScheduler>=3.10.0  # Job scheduling
+redis>=5.0.0  # Redis client (optional)
+rq>=1.14.0  # Redis queue (optional)
+
+# Utilities
+python-dotenv>=1.0.0  # Environment variables
+pydantic>=2.0.0  # Data validation
+pydantic-settings>=2.0.0  # Settings management
+loguru>=0.7.0  # Enhanced logging
+pandas>=2.0.0  # Data processing
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+
+# Code Quality
+black>=23.0.0  # Code formatter
+pylint>=2.17.0  # Linter
+mypy>=1.5.0  # Type checker
+flake8>=6.0.0  # Style guide
+pre-commit>=3.4.0  # Git hooks
+
+# Documentation
+sphinx>=7.0.0  # Documentation builder
+sphinx-rtd-theme>=1.3.0  # ReadTheDocs theme
+
+# NOTE: NO external SERP APIs (SerpAPI, Moz, Semrush, etc.)
+# All SERP scraping via Scrapling + CamoufoxBrowser = $0 cost

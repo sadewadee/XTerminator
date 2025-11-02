@@ -1,0 +1,87 @@
+# SERP Keyword Discovery Examples (Seeds + Signals)
+# Provider-agnostic. Use these inputs to run Phase 1 discovery.
+
+## Seeds: competitor domains
+competitor: contohwebbali.com
+competitor: hostingbali.id
+competitor: jasawebbali.co
+competitor: agensidigitalbali.com
+
+## Seeds: topics/queries (Bahasa Indonesia)
+seed: hosting di bali
+seed: jasa pembuatan website
+seed: pembuatan toko online
+seed: desain logo profesional
+seed: digital marketing bali
+
+## Autosuggest expansions (for seed: hosting di bali)
+# Expand a–z; each line is a query to fetch autosuggest
+suggest: hosting di bali a
+suggest: hosting di bali b
+suggest: hosting di bali c
+suggest: hosting di bali d
+suggest: hosting di bali e
+suggest: hosting di bali f
+suggest: hosting di bali g
+suggest: hosting di bali h
+suggest: hosting di bali i
+suggest: hosting di bali j
+suggest: hosting di bali k
+suggest: hosting di bali l
+suggest: hosting di bali m
+suggest: hosting di bali n
+suggest: hosting di bali o
+suggest: hosting di bali p
+suggest: hosting di bali q
+suggest: hosting di bali r
+suggest: hosting di bali s
+suggest: hosting di bali t
+suggest: hosting di bali u
+suggest: hosting di bali v
+suggest: hosting di bali w
+suggest: hosting di bali x
+suggest: hosting di bali y
+suggest: hosting di bali z
+
+## Related searches sampling (SERP footer) for: jasa pembuatan website
+related: jasa pembuatan website profesional
+related: jasa buat website murah
+related: jasa pembuatan website perusahaan
+related: jasa pembuatan toko online
+related: jasa pembuatan website wordpress
+related: jasa pembuatan landing page
+related: harga jasa pembuatan website
+related: jasa pembuatan website bali
+
+## People Also Ask (PAA) for: hosting di bali
+paa: Apa itu hosting di Bali?
+paa: Berapa harga hosting di Bali?
+paa: Hosting lokal vs internasional, mana yang lebih cepat?
+paa: Bagaimana cara memilih hosting untuk UMKM di Bali?
+paa: Apakah perlu hosting Indonesia untuk SEO lokal?
+paa: Apa perbedaan shared hosting dan VPS?
+paa: Apakah ada hosting dengan support bahasa Indonesia?
+paa: Bagaimana migrasi hosting ke provider baru?
+
+## Top-N page terms (titles/H1/H2) for: jasa pembuatan website
+# Derive via TF-IDF/bigrams from top 10
+top_terms: jasa web
+top_terms: landing page
+top_terms: toko online
+top_terms: company profile
+top_terms: SEO friendly
+top_terms: mobile responsive
+top_terms: paket harga
+top_terms: maintenance
+top_terms: portofolio
+top_terms: konsultasi gratis
+
+## Format hints → raw_keywords.json fields
+# keyword=<text>; source_provider in {serp_autosuggest, serp_related, serp_paa, top_terms}
+# signal_type in {suggestion, related, question, term}
+# seed=<domain|topic>; seed_type in {domain, topic, query}; lang=id; region=ID
+# intent_inferred optional; volume_estimate/difficulty_estimate optional
+
+# Existing seeds in repo (legacy file):
+seed: hosting di bali
+seed: jasa pembuatan website
